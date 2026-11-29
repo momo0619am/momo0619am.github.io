@@ -1,12 +1,145 @@
 <!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>ハンドルネームのポートフォリオ</title>
-  </head>
-  <body>
-    <h1>ハンドルネーム</h1>
-  </body>
-</html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF9FB">
+  <meta name="description" content="情報分野を学びながら、学ぶ人を支える仕事とWeb制作に取り組む、ももこのポートフォリオです。">
+  <title>ももこ | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="ももこのポートフォリオ、トップへ">m<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+      <a href="#about">About</a>
+      <a href="#works">Works</a>
+      <a href="#learning">Learning</a>
+      <a class="nav-contact" href="https://github.com/momo0619am" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
 
+  <main id="main">
+    <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> PORTFOLIO <span class="eyebrow-ja">情報分野を学ぶ学生</span></p>
+        <h1 id="hero-title">学びを支え、<br><span>つくる人</span>へ。</h1>
+        <p class="hero-lead">教えることと、つくること。<br>両方の経験を重ねながら、学びの場をよりよくする方法を探しています。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#works">制作・学習記録 <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#about">私について <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> Curious mind, kind learning.</div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="./assets/profile.jpg" alt="ピンク色の着物を着た、ももこの写真">
+          <span class="photo-caption">札幌から、学びとものづくりを。</span>
+        </div>
+        <span class="floating-flower flower-one" aria-hidden="true">✳</span>
+        <span class="floating-flower flower-two" aria-hidden="true">✳</span>
+        <span class="visual-label">HELLO, I'M MOMOKO</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="about section-shell section-pad" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2 id="about-title">学ぶ人の気持ちに寄り添い、<br>小さな一歩を支えたい。</h2>
+      </div>
+      <div class="about-content">
+        <p>通信制の情報系大学で学びながら、リモートのTAとして学習をサポートしています。わからないことが少しずつわかるようになる、その過程に伴走できることを大切にしています。</p>
+        <p>これからは情報科の高校教員を目指し、教える経験とWeb制作の学びをつなげていきたいです。将来は個人での仕事にも挑戦し、学生や女性が自分らしく働ける機会をつくることにも関心があります。</p>
+        <div class="about-values">
+          <span>学ぶ人に寄り添う</span><span>試して、形にする</span><span>学びを共有する</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="works section-pad" id="works" aria-labelledby="works-title">
+      <div class="section-shell">
+        <div class="section-heading heading-row">
+          <div>
+            <p class="eyebrow">02 / WORKS & PRACTICE</p>
+            <h2 id="works-title">授業でつくったもの、<br>学んでいること。</h2>
+          </div>
+          <p class="heading-note">一つずつ手を動かしながら、<br>プログラミングの基礎を学習中です。</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card work-card-featured">
+            <div class="card-topline"><span class="work-number">01</span><span class="work-type">JavaScript / 授業課題</span></div>
+            <div class="work-icon icon-flower" aria-hidden="true">✳</div>
+            <h3>「いいところ」診断</h3>
+            <p>名前の文字コードを使って診断文を選び、文章中の名前を置き換える処理に取り組みました。配列・関数・繰り返しを組み合わせる練習です。</p>
+            <div class="tag-list"><span>配列</span><span>関数</span><span>文字列</span></div>
+          </article>
+          <article class="work-card">
+            <div class="card-topline"><span class="work-number">02</span><span class="work-type">JavaScript / 基礎演習</span></div>
+            <div class="work-icon icon-check" aria-hidden="true">↗</div>
+            <h3>配列から最高得点を探す</h3>
+            <p>点数を一つずつ確認し、条件分岐で最高得点を更新。配列とfor文を使った繰り返し処理を学びました。</p>
+            <div class="tag-list"><span>配列</span><span>for文</span><span>if文</span></div>
+          </article>
+          <article class="work-card">
+            <div class="card-topline"><span class="work-number">03</span><span class="work-type">JavaScript / オブジェクト</span></div>
+            <div class="work-icon icon-clock" aria-hidden="true">◷</div>
+            <h3>時間あてゲーム</h3>
+            <p>開始・停止時刻を使って経過時間を計算するゲームを題材に、関連するデータや関数をオブジェクトにまとめる考え方を学習。</p>
+            <div class="tag-list"><span>オブジェクト</span><span>イベント</span><span>時間計測</span></div>
+          </article>
+          <article class="work-card">
+            <div class="card-topline"><span class="work-number">04</span><span class="work-type">HTML / CSS / GitHub Pages</span></div>
+            <div class="work-icon icon-star" aria-hidden="true">✦</div>
+            <h3>ポートフォリオサイト</h3>
+            <p>HTMLでページを組み立て、CSSでデザインし、GitHub Pagesで公開。学んだことを少しずつ形にしていく場所です。</p>
+            <div class="tag-list"><span>HTML</span><span>CSS</span><span>GitHub Pages</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="learning section-shell section-pad" id="learning" aria-labelledby="learning-title">
+      <div class="section-heading">
+        <p class="eyebrow">03 / LEARNING & VISION</p>
+        <h2 id="learning-title">これから育てていく力。</h2>
+      </div>
+      <div class="learning-layout">
+        <div class="learning-list">
+          <div class="learning-item"><span class="learning-index">01</span><div><h3>Web制作</h3><p>HTML・CSS・JavaScriptで、伝わりやすく使いやすいページをつくる。</p></div><span class="status">学習中</span></div>
+          <div class="learning-item"><span class="learning-index">02</span><div><h3>クリエイティブコーディング</h3><p>p5.js / Open Processingを通して、コードで表現する楽しさを学ぶ。</p></div><span class="status">学習中</span></div>
+          <div class="learning-item"><span class="learning-index">03</span><div><h3>情報科教育</h3><p>情報を学ぶ楽しさを伝えられる教員を目指し、学びを深める。</p></div><span class="status">目標</span></div>
+        </div>
+        <aside class="vision-card">
+          <span class="vision-mark" aria-hidden="true">“</span>
+          <p class="vision-label">MY VISION</p>
+          <h3>「わかった！」が<br>生まれる場所をつくる。</h3>
+          <p>教育とものづくりをつなぎ、誰かの学びや挑戦を後押しできる人へ。</p>
+          <a href="https://github.com/momo0619am" target="_blank" rel="noreferrer">GitHubで学習記録を見る <span aria-hidden="true">↗</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="contact-band">
+      <div class="section-shell contact-inner">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>学びながら、つくっています。</h2><p>制作物や学習の記録はGitHubにまとめていきます。</p></div>
+        <a class="button button-light" href="https://github.com/momo0619am" target="_blank" rel="noreferrer">GitHubを見る <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="wordmark" href="#top" aria-label="ページ上部へ">m<span>.</span></a>
+    <p>Made with curiosity & care.</p>
+    <p>© <span id="current-year"></span> Momoko</p>
+  </footer>
+</body>
+</html>
